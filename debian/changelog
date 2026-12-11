@@ -1,3 +1,11 @@
+autoterm (0.1.1-2) unstable; urgency=medium
+
+  * Rebuild under a new revision: the archive held a different .deb under
+    0.1.1-1 (an older pipeline's build), which every release kept in
+    place of this repo's build.
+
+ -- Thallium Project <noreply@thallium81.dev>  Fri, 11 Dec 2026 12:00:00 +0000
+
 autoterm (0.1.1-1) unstable; urgency=medium
 
   * Commands that can run other commands (env, fd, rg) and history are
